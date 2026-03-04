@@ -1,0 +1,48 @@
+İlaç Grupları (Kategoriler)
+Listedeki kodların baş harfleri şu tıbbi grupları temsil etmektedir:
+
+A Grubu: Mide ve Sindirim Sistemi (Örn: Majezik, Rennie, Nexium)
+
+B Grubu: Kan ve Pıhtılaşma (Örn: Coraspin, Kan sulandırıcılar)
+
+C Grubu: Kalp ve Tansiyon (Örn: Concor, Beloc, Tansiyon ilaçları)
+
+D Grubu: Dermatoloji / Cilt (Örn: Fucidin, Bepanthol, Kremler)
+
+N Grubu: Sinir Sistemi ve Ağrı Kesiciler (Örn: Parol, Arveles, Aspirin)
+
+G Grubu: Üroloji ve Hormon (Örn: Monurol, Proscar)
+
+H Grubu: Hormon ve Kortikosteroidler (Örn: Euthyrox, Prednol)
+
+L Grubu: Onkoloji ve Romatoloji (Ağır ilaçlar: Methotrexate, Kanser ilaçları)
+
+M Grubu: Kas ve İskelet Sistemi (Örn: Kas gevşeticiler, Etolax)
+
+P Grubu: Antiparaziter (Örn: Vermox, Parazit ilaçları)
+
+R Grubu: Solunum Sistemi (Örn: Asbron, Öksürük şurupları/hapları)
+
+S Grubu: Göz Sağlığı (Örn: Göz damlaları, Visine)
+
+V Grubu: Vitamin ve Takviyeler (Örn: C Vitamini, B12, Demir)
+
+2. Mg Değer Kodları (a, b, c, e)
+Kodların sonundaki küçük harfler, ilacın miligram (dozaj) değerini belirtmektedir:
+
+a harfi = 100 mg
+
+Örnek: A1a (Majezik 100 mg), N1a (Parol 100 mg)
+
+b harfi = 150 mg
+
+Örnek: N5b (Vermidon 150 mg), N10b (Apranax 150 mg)
+
+c harfi = 200 mg
+
+Örnek: A1c yerine listede A1e var ama genel olarak N3c (Arveles 200 mg), C1c (Concor 200 mg)
+
+e harfi = 500 mg
+
+Örnek: A1e (Majezik 500 mg), N1e (Parol 500 mg)
+
